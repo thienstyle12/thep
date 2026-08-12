@@ -54,7 +54,7 @@ MERGE INTO categories (id, name, code) KEY(code) VALUES
 (2, 'Dây Thép & Thép Rút', 'DAY_THAP_RUT'),
 (3, 'Lưới Thép Công Trình', 'LUOI_THAP'),
 (4, 'Thép Hộp & Xà Gồ', 'THAP_HOP'),
-(5, 'Thép Hình & Thép Tấm', 'THAP_HINH');git remote add origin https://github.com/thienstyle12/thep.git
+(5, 'Thép Hình & Thép Tấm', 'THAP_HINH');
 
 -- Dữ liệu mẫu sản phẩm
 MERGE INTO products (id, category_id, name, sku, specifications, unit, price_per_unit, stock_quantity, description, badge, image_url, is_active) KEY(id) VALUES
