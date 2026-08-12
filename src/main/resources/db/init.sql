@@ -70,3 +70,8 @@ MERGE INTO products (id, category_id, name, sku, specifications, unit, price_per
 (10, 4, 'Thép Hộp Vuông 40x40 Kẽm', 'TH-4040', 'Dày 1.4mm • Dài 6m', 'Cây', 165000, 600, 'Thép hộp mạ kẽm vuông Hòa Phát / Hoa Sen, dán nhãn đàng hoàng, chuẩn ly.', 'Phổ Biến', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOj514AJbAquo7ikCPusFHze6OWRWZD6NTcPS6WHwdw&s=10', true),
 (11, 5, 'Thép V Góc V50x50x5', 'TV-5050', 'Cánh 50mm • Dày 5mm • Dài 6m • W=22.3kg', 'Cây', 375000, 180, 'Thép góc V mạ kẽm nhúng nóng / đen dùng gia công tháp truyền tải, kệ kho, khung đỡ.', 'Sẵn Kho', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi7AsCl1hKtI-3OMHGSWZl1rcxrKUiuBD0NF0gS_ZxBQ&s=10', true),
 (12, 5, 'Thép I Định Hình I150x75', 'TI-150', 'Cao 150mm • Cánh 75mm • Dài 6m • W=84kg', 'Cây', 1420000, 90, 'Thép I150 nhập khẩu / An Khánh tiêu chuẩn SS400 chịu uốn chịu tải công trình nhà xưởng.', 'Chính Hãng', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfk0bMjqTuL8r98SRKGyLgD1Z-tiOmp9rXOZjb68GRgw&s=10', true);
+
+ALTER TABLE categories ALTER COLUMN id RESTART WITH 100;
+ALTER TABLE products ALTER COLUMN id RESTART WITH 100;
+ALTER TABLE orders ALTER COLUMN id RESTART WITH 100;
+ALTER TABLE order_items ALTER COLUMN id RESTART WITH 100;
